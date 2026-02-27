@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(1:*)",
+      "Bash(npm:*)",
+      "Bash(node --version:*)",
+      "Bash(cmd /c \"type C:\\\\Users\\\\yhpik\\\\IdeaProjects\\\\japanese_practice\\\\package.json 2>&1 || echo NOT_FOUND\")",
+      "Bash(dir:*)",
+      "Bash(printf:*)"
+    ]
+  }
+}
