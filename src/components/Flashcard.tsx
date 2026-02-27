@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { db, type Word } from '../db';
 import { calcSrs, type Rating } from '../srs';
 import { IconCalendar, IconRepeat, IconArrowLeft, IconArrowRight } from '../icons';
