@@ -119,10 +119,22 @@ export default function Flashcard() {
       {flipped && (
         mode === 'srs' ? (
           <div className="rating-buttons">
-            <button className="btn-again" onClick={() => handleRating('again', word)}>もう一度</button>
-            <button className="btn-hard" onClick={() => handleRating('hard', word)}>難しい</button>
-            <button className="btn-good" onClick={() => handleRating('good', word)}>OK</button>
-            <button className="btn-easy" onClick={() => handleRating('easy', word)}>簡単</button>
+            {(['again', 'hard', 'good', 'easy'] as Rating[]).map(rating => {
+              const result = calcSrs(rating, word.interval, word.easeFactor, word.repetitions);
+              const days = Math.round(result.interval);
+              const label = { again: 'もう一度', hard: '難しい', good: 'OK', easy: '簡単' }[rating];
+              const dayLabel = days === 1 ? '1日後' : `${days}日後`;
+              return (
+                <button
+                  key={rating}
+                  className={`btn-${rating}`}
+                  onClick={() => handleRating(rating, word)}
+                >
+                  <span className="btn-label">{label}</span>
+                  <span className="btn-days">{dayLabel}</span>
+                </button>
+              );
+            })}
           </div>
         ) : (
           <div className="rating-buttons">

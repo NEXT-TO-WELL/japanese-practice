@@ -25,7 +25,10 @@ export function calcSrs(
   } else {
     newReps += 1;
     if (newReps === 1) {
-      newInterval = 1;
+      if (rating === 'easy') newInterval = 7;
+      else if (rating === 'good') newInterval = 3;
+      else if (rating === 'hard') newInterval = 2;
+      else newInterval = 1;
     } else if (newReps === 2) {
       newInterval = 6;
     } else {
