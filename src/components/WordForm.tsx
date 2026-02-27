@@ -54,10 +54,6 @@ export default function WordForm({ onSaved, editWord }: Props) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!japanese.trim() || !romaji.trim() || !meaning.trim()) {
-      setError('すべての項目を入力してください');
-      return;
-    }
     setError('');
     const now = Date.now();
     if (editWord) {
