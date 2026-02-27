@@ -7,7 +7,11 @@
       "Bash(node --version:*)",
       "Bash(cmd /c \"type C:\\\\Users\\\\yhpik\\\\IdeaProjects\\\\japanese_practice\\\\package.json 2>&1 || echo NOT_FOUND\")",
       "Bash(dir:*)",
-      "Bash(printf:*)"
+      "Bash(printf:*)",
+      "Bash(git remote set-url:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ]
   }
 }
